@@ -10,7 +10,7 @@ from database import engine, get_db
 # Create database tables
 models.Base.metadata.create_all(bind=engine)
 
-
+#FastAPI object creation
 app = FastAPI(
     title="Multi-Vendor Payout & Settlement Engine"
 )
